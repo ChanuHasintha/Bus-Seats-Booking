@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "294024135996",
+    "project_id": "sing-in-sing-up-399b3",
+    "storage_bucket": "sing-in-sing-up-399b3.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:294024135996:android:af227f442d2af01ce0ca39",
+        "android_client_info": {
+          "package_name": "com.s22010004.project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATFS3fUZmAz5VKRljjZd9jCpCSab5uQpo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

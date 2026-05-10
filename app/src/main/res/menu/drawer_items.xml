@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/notice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:title="Notice"
+        android:icon="@drawable/baseline_notifications_24"/>
+
+    <item
+        android:id="@+id/start"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:title="Home"
+        android:icon="@drawable/baseline_home_24"/>
+
+    <item
+        android:id="@+id/location"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:title="Location"
+        android:icon="@drawable/baseline_place_24"/>
+    <item
+        android:id="@+id/on_going"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:title="On Going Activity"
+        android:icon="@drawable/baseline_bookmark_24"/>
+    <item
+        android:id="@+id/about"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:title="About"
+        android:icon="@drawable/baseline_description_24"/>
+
+</menu>
